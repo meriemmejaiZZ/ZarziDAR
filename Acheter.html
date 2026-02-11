@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Immobilier Djerba & Zarzis</title>
+    <link rel="stylesheet" href="Acheter.css">
+    <script>
+        function openit(pageUrl) {
+            document.getElementsByName('ContenuIframe')[0].src = pageUrl;
+        }
+    </script>
+</head>
+<body name="ContenuIframe">
+    
+    
+    <div class="Boite-decouverte un">
+        <div class="Boite-recherche">
+            <select class="select" id="lieu">
+                <option value="tous">Tous les lieux</option>
+                <option value="Centre-Ville">Centre Ville</option>
+                <option value="Sanghou">Sanghou</option>
+                <option value="Chkirben">Chkirben</option>
+                <option value="Houmt-Souk">Houmt Souk</option>
+                <option value="Ogla">Ogla</option>
+                <option value="Aghir">Aghir</option>
+                <option value="Midoun">Midoun</option>
+                <option value="Swihel">Swihel</option>
+            </select>
+            
+            <select class="select" id="type">
+                <option value="tous">Tous les biens</option>
+                <option value="Maison">Maison</option>
+                <option value="Villa">Villa</option>
+                <option value="Studio">Studio</option>
+                <option value="Appartement">Appartement</option>
+                <option value="Hotel">Hotel</option>
+                <option value="Local-Commercial">Local Commercial</option>
+            </select>
+            
+            <input type="number" id="surface" placeholder="Surface max (m²)">
+            
+            <input type="number" id="prix" placeholder="Prix max (DT)">
+            
+            <button onclick="reinitialiser()">Tout voir</button>
+            
+            <!-- Correction : guillemet en trop -->
+            <img src="icone-recherche.png" class="icone-recherche" onclick="filtrer()">
+        </div>
+    </div>
+    
+    <div class="Boite-decouverte deux" id="resultats">
+        
+        <div class="section" id="section-maison">
+            <div class="titre">
+                <div class="line"></div>
+                <span class="decouverte">Maison</span>
+                <div class="line"></div>
+            </div>
+            
+            <div class="ligne-articles">
+                <div class="Boite-article" data-lieu="Sanghou" data-type="Maison" data-prix="450000" data-surface="405" onclick="openit('maison-1.html')">
+                    <img src="maison-1.jpg" class="image-article" alt="Maison à Sanghou">
+                    <div class="description-article">
+                        <h1>Maison à Sanghou, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">450 000 DT</span>
+                            <span class="surface">405 m²</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="Boite-article" data-lieu="Chkirben" data-type="Maison" data-prix="280000" data-surface="700">
+                    <img src="maison-2.jpg" class="image-article" alt="Maison à Chkirben">
+                    <div class="description-article">
+                        <h1>Maison à Chkirben, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">280 000 DT</span>
+                            <span class="surface">700 m²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="section" id="section-villa">
+            <div class="titre">
+                <div class="line"></div>
+                <span class="decouverte">Villa</span>
+                <div class="line"></div>
+            </div>
+            
+            <div class="ligne-articles">
+                <div class="Boite-article" data-lieu="Houmt-Souk" data-type="Villa" data-prix="600000" data-surface="900">
+                    <img src="villa-1.jpg" class="image-article" alt="Villa à Houmt Souk">
+                    <div class="description-article">
+                        <h1>Villa à Houmt Souk, Djerba</h1>
+                        <div class="details-article">
+                            <span class="Prix">600 000 DT</span>
+                            <span class="surface">900 m²</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="Boite-article" data-lieu="Aghir" data-type="Villa" data-prix="490000" data-surface="329">
+                    <img src="villa-2.jpg" class="image-article" alt="Villa à Aghir">
+                    <div class="description-article">
+                        <h1>Villa à Aghir, Djerba</h1>
+                        <div class="details-article">
+                            <span class="Prix">490 000 DT</span>
+                            <span class="surface">329 m²</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="Boite-article" data-lieu="Ogla" data-type="Villa" data-prix="400000" data-surface="430">
+                    <img src="villa-3.jpg" class="image-article" alt="Villa à Ogla">
+                    <div class="description-article">
+                        <h1>Villa à Ogla, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">400 000 DT</span>
+                            <span class="surface">430 m²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="section" id="section-studio">
+            <div class="titre">
+                <div class="line"></div>
+                <span class="decouverte">Studio</span>
+                <div class="line"></div>
+            </div>
+            
+            <div class="ligne-articles">
+                <div class="Boite-article" data-lieu="Sanghou" data-type="Studio" data-prix="1000000" data-surface="115">
+                    <img src="studio.png" class="image-article" alt="Studio à Sanghou">
+                    <div class="description-article">
+                        <h1>Studio à Sanghou, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">1 000 000 DT</span>
+                            <span class="surface">115 m²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="section" id="section-appartement">
+            <div class="titre">
+                <div class="line"></div>
+                <span class="decouverte">Appartement</span>
+                <div class="line"></div>
+            </div>
+            
+            <div class="ligne-articles">
+                <div class="Boite-article" data-lieu="Midoun" data-type="Appartement" data-prix="255000" data-surface="168">
+                    <img src="appartement-1.jpg" class="image-article" alt="Appartement à Midoun">
+                    <div class="description-article">
+                        <h1>Appartement à Midoun, Djerba</h1>
+                        <div class="details-article">
+                            <span class="Prix">255 000 DT</span>
+                            <span class="surface">168 m²</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="Boite-article" data-lieu="Centre-Ville" data-type="Appartement" data-prix="85000" data-surface="98.52">
+                    <img src="appartement-2.jpg" class="image-article" alt="Appartement à Centre Ville">
+                    <div class="description-article">
+                        <h1>Appartement à Centre Ville, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">85 000 DT</span>
+                            <span class="surface">98.52 m²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="section" id="section-hotel">
+            <div class="titre">
+                <div class="line"></div>
+                <span class="decouverte">Hotel</span>
+                <div class="line"></div>
+            </div>
+            
+            <div class="ligne-articles">
+                <div class="Boite-article" data-lieu="Sanghou" data-type="Hotel" data-prix="4000000" data-surface="1650">
+                    <img src="Hotel-1.jpg" class="image-article" alt="Hôtel à Sanghou">
+                    <div class="description-article">
+                        <h1>Hôtel à Sanghou, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">4 000 000 DT</span>
+                            <span class="surface">1650 m²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        
+        <div class="section" id="section-local">
+            <div class="titre">
+                <div class="line"></div>
+                <span class="decouverte">Local Commercial</span>
+                <div class="line"></div>
+            </div>
+            
+            <div class="ligne-articles">
+                <div class="Boite-article" data-lieu="Swihel" data-type="Local-Commercial" data-prix="85000" data-surface="85">
+                    <img src="locale-1.png" class="image-article" alt="Local commercial à Swihel">
+                    <div class="description-article">
+                        <h1>Local commercial à Swihel, Zarzis</h1>
+                        <div class="details-article">
+                            <span class="Prix">85 000 DT</span>
+                            <span class="surface">85 m²</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function filtrer() {
+            const lieu = document.getElementById('lieu').value;
+            const type = document.getElementById('type').value;
+            const prixMax = document.getElementById('prix').value;
+            const surfaceMax = document.getElementById('surface').value;
+            
+            const articles = document.querySelectorAll('.Boite-article');
+            
+            articles.forEach(article => {
+                const articleLieu = article.getAttribute('data-lieu');
+                const articleType = article.getAttribute('data-type');
+                const articlePrix = parseInt(article.getAttribute('data-prix'));
+                const articleSurface = parseFloat(article.getAttribute('data-surface')); // Correction: parseFloat pour les décimales
+                
+                const lieuOk = (lieu === 'tous' || articleLieu === lieu);
+                const typeOk = (type === 'tous' || articleType === type);
+                const prixOk = (prixMax === '' || articlePrix <= parseInt(prixMax));
+                const surfaceOk = (surfaceMax === '' || articleSurface <= parseFloat(surfaceMax));
+                
+                if (lieuOk && typeOk && prixOk && surfaceOk) {
+                    article.style.display = 'flex';
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+            
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                const articlesVisibles = section.querySelectorAll('.Boite-article[style*="display: flex"], .Boite-article:not([style*="display: none"])');
+                if (articlesVisibles.length > 0) {
+                    section.style.display = 'block';
+                } else {
+                    section.style.display = 'none';
+                }
+            });
+        }
+        
+        function reinitialiser() {
+            document.getElementById('lieu').value = 'tous';
+            document.getElementById('type').value = 'tous';
+            document.getElementById('prix').value = '';
+            document.getElementById('surface').value = '';
+            
+            const articles = document.querySelectorAll('.Boite-article');
+            articles.forEach(article => {
+                article.style.display = 'flex';
+            });
+            
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.style.display = 'block';
+            });
+        }
+        
+        document.addEventListener('DOMContentLoaded', reinitialiser);
+    </script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    animation: slideBackground 40s infinite;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+@keyframes slideBackground {
+    0%, 25% {
+        background-image: url('image-1.jpg');
+    }
+    26%, 50% {
+        background-image: url('image-4.jpg');
+    }
+    51%, 75% {
+        background-image: url('image-6.jpg');
+    }
+    76%, 100% {
+        background-image: url('image-7.jpg');
+    }
+}
+
+
+.Boite-decouverte.un {
+    height: 15vh;
+    position: relative;
+    margin-top: 30%;
+}
+
+.Boite-decouverte {
+    background-color: rgba(247, 243, 232, 0.8);
+    background-size: cover;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.Boite-recherche {
+    background-color: rgb(255, 255, 255);
+    height: 5vh;
+    width: 60%;
+    display: inline-flex;
+    gap: 20px;
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    border-radius: 5px;
+    padding: 10px;
+    align-items: center;
+}
+
+.select {
+    height: 30px;
+    width: 150px;
+    margin-right: 20px;
+    border: none;
+    background-color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    padding: 0 5px;
+    border-bottom: 2px solid rgb(230, 198, 116);
+}
+
+.Boite-recherche input {
+    height: 30px;
+    width: 200px;
+    margin-right: 20px;
+    border: none;
+    background-color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    padding: 0 10px;
+    border-bottom: 2px solid rgb(230, 198, 116);
+}
+
+.Boite-recherche button {
+    height: 30px;
+    padding: 0 15px;
+    background-color: rgb(230, 198, 116);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    cursor: pointer;
+    margin-right: 20px;
+    transition: background-color 0.3s;
+}
+
+.Boite-recherche button:hover {
+    background-color: rgb(210, 178, 96);
+}
+
+.icone-recherche {
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+
+.Boite-decouverte.deux {
+    height: auto;
+    padding: 70px 20px;
+    margin-top: 20%;
+    background-color: rgba(247, 243, 232, 0.95);
+}
+
+
+.titre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin: 40px 0 60px 0;
+}
+
+.line {
+    height: 50px;
+    width: 1px;
+    background-color: black;
+}
+
+.decouverte {
+    text-align: center;
+    font-size: 50px;
+    font-weight: lighter;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    color: #000000;
+    text-shadow: 2px 1px 2px #2A190F;
+    text-transform: uppercase;
+}
+
+
+.articles-agences {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+.Boite-agence {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(161, 136, 127, 0.2);
+}
+
+.Boite-agence:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.image-agence {
+    width: 100%;
+    height: 100px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 2px solid rgb(230, 198, 116);
+}
+
+.description-agence {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.description-agence h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.type-agence {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    color: rgb(161, 136, 127);
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.description-courte {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.details-agence {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid rgba(161, 136, 127, 0.2);
+}
+
+.place {
+    font-size: 16px;
+    color: white;
+    background-color: rgb(161, 136, 127);
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.place a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.place:hover {
+    background-color: rgb(140, 116, 107);
+}
+
+
+@media (max-width: 768px) {
+    .Boite-recherche {
+        flex-wrap: wrap;
+        height: auto;
+        width: 90%;
+        left: 5%;
+        padding: 15px;
+        gap: 10px;
+    }
+    
+    .select,
+    .Boite-recherche input {
+        width: calc(50% - 10px);
+        margin-right: 0;
+    }
+    
+    .Boite-recherche button {
+        width: 100%;
+        margin-top: 10px;
+    }
+    
+    .articles-agences {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 10px;
+    }
+    
+    .decouverte {
+        font-size: 36px;
+    }
+    
+    .Boite-decouverte.deux {
+        padding: 40px 10px;
+        margin-top: 40%;
+    }
+}
+
+@media (max-width: 480px) {
+    .Boite-recherche {
+        flex-direction: column;
+    }
+    
+    .select,
+    .Boite-recherche input {
+        width: 100%;
+    }
+    
+    .decouverte {
+        font-size: 28px;
+    }
+    
+    .Boite-agence {
+        padding: 15px;
+    }
+}

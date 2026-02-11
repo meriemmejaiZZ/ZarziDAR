@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    height: auto;
+    box-sizing: border-box;
+     outline: 0;
+     vertical-align: baseline ;
+
+}
+div{
+    margin: 0;
+    padding: 0;
+    border: none;
+
+}
+section{
+    margin: 0;
+    padding: 0;
+
+}
+body {
+    margin: 0;
+    padding: 0;
+    
+}
+.en-tete{
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    animation: slideBackground 35s infinite;
+    height: 160vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    z-index: -1;
+}
+
+@keyframes slideBackground {
+  0%, 14.29% {
+    background-image: url('photo1.jpg');
+  }
+  14.3%, 28.57% {
+    background-image: url('photo2.jpg');
+  }
+  28.58%, 42.85% {
+    background-image: url('photo3.jpg');
+  }
+  42.86%, 57.13% {
+    background-image: url('photo4.jpg');
+  }
+  57.14%, 71.41% {
+    background-image: url('photo5.jpg');
+  }
+  71.42%, 85.69% {
+    background-image: url('photo6.jpg');
+  }
+  85.7%, 100% {
+    background-image: url('photo7.jpg');
+  }
+}
+
+
+.sous-texte {
+    position: relative;
+    top: 40%;
+    left: 5%;
+    text-align: left;
+    height: 30px; 
+}
+.sous-texte .title::before {
+    content: '';
+    animation: title 35s infinite;
+    display: inline-block;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 50px;
+    font-weight: 100;
+}
+
+@keyframes title {
+    0%, 14.29% {
+        content: "L'Art de l'Habitat Exceptionnel";
+        color: black;
+    }
+    14.3%, 28.57% {
+        content: 'MAISONS DE CARACTÈRE';
+        color: black;
+    }
+    28.58%, 42.85% {
+        content: "APPARTEMENTS SIGNATURE";
+        color: rgb(30, 30, 30);
+    }
+    42.86%, 57.13% {
+        content: "HÔTELS PARTICULIERS";
+        color: black;
+    }
+    57.14%, 71.41% {
+        content: "VILLAS CONTEMPORAINES";
+        color: rgb(30, 30, 30);
+    }
+    71.42%, 85.69% {
+        content: "PENTHOUSES EXCLUSIFS";
+        color: 		#EDE8D0;
+    }
+    85.7%, 100% {
+        content: "PROPRIÉTÉS D'EXCEPTION";
+        color: #2A190F;
+    }
+}
+.sous-texte .description::before {
+    content: '';
+    animation: description 35s infinite;
+    display: inline-block;
+    font-family: 'Montserrat', 'Helvetica Neue', sans-serif;
+    font-size: large;
+    font-weight: 200;
+}
+
+@keyframes description {
+    0%, 14.29% {
+        color: black;
+        content: 'Nous créons des espaces qui transcendent la simple habitation pour devenir le théâtre de vies exceptionnelles.';
+    }
+    14.3%, 28.57% {
+        color: black;
+        content: "Des résidences où chaque pierre raconte une histoire, chaque espace respire l'authenticité.";
+    }
+    28.58%, 42.85% {
+        color: rgb(30, 30, 30);
+        content: "Des ciels de ville où le design rencontre la fonctionnalité, des hauteurs qui inspirent.";
+    }
+    42.86%, 57.13% {
+        color: black;
+        content: "L'alliance parfaite entre patrimoine historique et confort contemporain.";
+    }
+    57.14%, 71.41% {
+        color: rgb(30, 30, 30);
+        content: "L'architecture au service du bien-être, la lumière comme premier matériau.";
+    }
+    71.42%, 85.69% {
+        color: #EDE8D0;
+        content: "Des panoramas à couper le souffle, une intimité au-dessus de la ville.";
+    }
+    85.7%, 100% {
+        color: #2A190F;
+        content: "L'inaccessible rendu accessible, le rêve transformé en adresse.";
+    }
+}
+.Boite-decouverte {
+    background-color: rgb(212, 191, 168);
+    width: 100%;
+    margin-top: 30%;
+    border-radius: 25px 25px 0 0;
+    height: 70vh;
+    z-index: 1;
+    position: relative;
+    top: 50%;
+    padding: 20px;
+
+}
+.Boite-decouverte::before {
+    content: '';
+    position: absolute;
+    bottom: 50%;
+    left: 0;
+    right: 0;
+    height: 5px;
+    border-radius: 25px  25px  0 0;
+}
+
+.line{
+    height: 50px;
+    width: 1px;
+    background-color: black;
+    
+}
+.titre{
+     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; 
+    margin: 40px 0;
+}
+ .decouverte{
+    text-align: center;
+    font-size: 50px;
+    font-weight: lighter;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    color: #5A2E10;
+    text-shadow:  2px 1px 2px #2A190F;
+    text-transform: uppercase;
+}
+.presentation{font-size: 15px;
+    font-weight: 100;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    line-height: 40px;}
+.secteurs{
+    margin-top: 30%;
+}
+.les-annonces-1 {
+    display: flex;
+    align-items:self-start;
+    background: linear-gradient(to bottom,
+    #FFFFFF,
+    #F7F3E8,
+    #EAE6DC
+);
+    border-radius: 10px;
+    margin: 80px 80px;
+}
+
+.immobilier1{
+    width: 2000px;
+    height: 600px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    margin-left: 5%;
+}
+
+.Boite-annonce-description-1 {
+    padding: 20px;
+    background-color: white;
+    margin-top: 15%;
+    margin-left: -150px;
+    height: auto;
+    animation: slide 1s ease-out ;
+    animation-fill-mode: forwards;
+    
+}
+.les-annonces-1:hover .Boite-annonce-description-1 {
+    animation: slide 4s ease-out 1s;
+    animation-play-state: running;
+    
+}
+@keyframes slide {
+    0% {
+        transform: translateX(-300%);
+    }
+    50% {
+        transform: translateX(-200px);
+    }
+    100% {
+        transform: translateX(-150px);
+    }
+}
+
+
+
+.les-annonces-1 .Boite-annonce-description-1 {
+    text-align: left;
+}
+
+.description {
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+}
+
+ .les-annonces-1 .titre-annonce {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #D4A55E;
+    text-transform: uppercase;
+    font-family: 'Playfair Display', 'Georgia', serif;
+}
+
+.les-annonces-2 {
+    display: flex;
+    align-items: flex-start;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin: 20px 0;
+    flex-direction: row-reverse;
+}
+
+.immobilier2 {
+    width: 2000px;
+    height: 600px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    margin-right: 5%;
+    margin-left: 0;
+}
+
+.Boite-annonce-description-2 {
+    padding: 20px;
+    background-color: white;
+    margin-top: 15%;
+    margin-right: -150px;
+    margin-left: 0;
+    height: 300px;
+    animation: slide-right 1s ease-out;
+    animation-fill-mode: forwards;
+}
+
+.les-annonces-2:hover .Boite-annonce-description-2 {
+    animation: slide-right 1s ease-out;
+    animation-play-state: running;
+    margin-left: 5%;
+}
+
+@keyframes slide-right {
+    0% {
+        transform: translateX(300%);
+    }
+    50% {
+        transform: translateX(200px);
+    }
+    100% {
+        transform: translateX(150px);
+    }
+}
+
+.les-annonces-2 .Boite-annonce-description-2 {
+    text-align: left;
+}
+
+.description {
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+}
+
+.titre-annonce {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #8C837E;
+    text-transform: uppercase;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    text-align: left;
+}
+.office{
+    height: 100vh;
+    width: 80%;
+}
